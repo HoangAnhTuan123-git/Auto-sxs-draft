@@ -1,0 +1,60 @@
+SWORD X STAFF - TỰ NHẶT KHOAI TÂY VÀ DÂU DOO DOO
+================================================
+
+Script tự xem các điểm có khoai tây và Dâu Doo Doo ở Rừng Đại Ngàn,
+thấy cây thì bấm để nhân vật tới nhặt. Script không đánh quái, không mua gì
+và không khám phá bản đồ.
+
+
+ĐỌC TRƯỚC KHI DÙNG
+- Dùng script có thể khiến tài khoản game bị khóa. Bạn tự quyết định có dùng
+  hay không. Nên thử bằng tài khoản phụ trước.
+- Script điều khiển chuột thật của máy tính. Trong lúc nó chạy, bạn không
+  dùng chuột được.
+- Mới chỉ thử trên một máy: Samsung S23 Ultra, bản tiếng Việt, qua Phone Link
+  trên Windows 11. Máy khác có thể phải chỉnh (xem phần cuối).
+
+
+CẦN CÓ
+- Máy tính Windows và Python 3.10 trở lên (https://www.python.org/downloads/,
+  nhớ tick "Add python.exe to PATH" khi cài).
+- Phone Link chiếu được màn hình điện thoại lên máy tính. Tính năng này chỉ có
+  trên một số máy Android như Samsung.
+- Nhân vật đã mở bản đồ Rừng Đại Ngàn. Điểm nào còn trong sương mù thì script
+  bỏ qua.
+
+
+CÁCH DÙNG
+1. Giải nén ra một thư mục riêng.
+2. Bấm đúp "1 - Cai dat.bat". Chỉ cần làm một lần, cần có mạng.
+3. Trên điện thoại, bật Không làm phiền. Mở màn hình điện thoại trong
+   Phone Link, vào game, ra bản đồ Rừng Đại Ngàn (thấy nhân vật đứng trên ô).
+4. Bấm đúp "2 - Kiem tra.bat". Bước này không bấm gì vào game.
+   Phải thấy dòng "Màn hình: đi bộ (view)". Nếu thấy "KHÔNG NHẬN RA", xem
+   phần cuối.
+5. Bấm đúp "3 - Nhat do.bat". Mỗi lần chạy 10 phút. Lần đầu hãy ngồi xem.
+
+Dừng giữa chừng: giữ phím F8, hoặc bấm vào cửa sổ đen rồi nhấn Ctrl+C.
+Đừng che hoặc thu nhỏ cửa sổ điện thoại khi đang chạy.
+
+
+CẦN BIẾT
+- Game giới hạn mỗi ngày 20 lần nhặt khoai và 10 lần nhặt dâu. Script chỉ đếm
+  trong lần chạy hiện tại, không biết bạn đã nhặt bao nhiêu trước đó.
+- Mỗi lúc chỉ khoảng 7 trong 36 điểm có khoai, và người chơi khác cũng nhặt
+  chung. Có lúc chạy vài phút mới gặp một cây.
+- Nếu có màn hình lạ hiện ra (trận đánh, bảng thông báo), script dừng và lưu
+  ảnh vào thư mục "runs". Ảnh có thể chứa tên nhân vật và khung chat của bạn,
+  hãy xem lại trước khi gửi cho ai.
+
+
+NẾU KHÔNG CHẠY ĐÚNG TRÊN MÁY BẠN
+Đưa cả thư mục này cho AI của bạn (Claude Code, Cursor...) và nói:
+  "Đọc file CHO-AI.md rồi giúp tôi chỉnh script cho điện thoại của tôi."
+Kèm theo file check.png do bước 4 tạo ra.
+
+
+NGUỒN
+Tọa độ các điểm lấy từ bản đồ của Purrwikimania:
+https://www.purrwikimania.com/gathering-map
+Xin hỏi họ trước nếu bạn muốn chia sẻ rộng rãi.

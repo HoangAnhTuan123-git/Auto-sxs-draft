@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+# Screenshots: may show the player name, ID and chat
+runs/
+check.png
